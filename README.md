@@ -27,15 +27,15 @@ This system replaces that fragmented handoff with one owned workflow from first 
 
 ### Live Screens
 #### 1. Booking & Timezone Availability
-![Booking and Availability](cockpit.png)
+<img width="1552" height="976" alt="cockpit" src="https://github.com/user-attachments/assets/76747bc3-d8d9-427b-9332-39ba72f636a5" />
 
 #### 2. Lead Qualification Form
-![Lead Qualification Form](b2b-lead-qualification-booking-form.png)
+<img width="830" height="826" alt="b2b-lead-qualification-booking-form" src="https://github.com/user-attachments/assets/f5cc9e96-3a24-4736-a606-cf2d53320b82" />
 
 #### 3. Internal Pipeline CRM
-![Admin Kanban CRM](admin-cockpit.png)
+<img width="1547" height="976" alt="admin-cockpit" src="https://github.com/user-attachments/assets/516d96eb-dc8f-428f-83e2-a996c281efd5" />
 
----
+
 
 ### Deployment & Ownership
 - Deployed isolated on the client's own domain and database in **3 to 5 business days** (no monthly per-seat SaaS fees).
