@@ -1,6 +1,6 @@
 # Revenue Intake & Scheduling Cockpit
+<img width="2400" height="1260" alt="social-graph-logo" src="https://github.com/user-attachments/assets/ef1647f0-4891-4940-a614-209398daf119" />
 Public overview and live preview of the Revenue Intake & Scheduling Cockpit by Nitin Systems.
-![Revenue Intake & Scheduling Cockpit](social-graph-logo.png)
 
 Live preview: **[https://cockpit.nitinsystems.com](https://cockpit.nitinsystems.com)**
 
